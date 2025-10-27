@@ -1,0 +1,12 @@
+root = true
+
+[*.cs]
+indent_style = space
+indent_size = 4
+# Keep open brace on the same line for all constructs
+# Options: none, types, methods, properties, accessors, control_blocks, anonymous_methods, object_collection_array_initializers
+csharp_new_line_before_open_brace = none
+
+[*.{cs,csx}]
+# Optional: prefer utf-8
+charset = utf-8
